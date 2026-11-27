@@ -1,0 +1,18 @@
+
+# Cloudflare local files
+.wrangler/
+
+# Dependencies
+node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+.dev.vars
+
+# Build files
+dist/
+
+# Backup files
+index.backup*.html
+index.dark-backup.html
